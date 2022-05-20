@@ -29,7 +29,7 @@ Can be either:
 
 #### `catalyst`
 
-An `Item` object that specifies the valid catalyst for this component. Controlled by namespaced ID.
+An `Ingredient` object, such as in recipe files, that specifies the valid catalyst for this component.
 
 #### `index`
 
@@ -75,7 +75,7 @@ Purpeille provides four new attributes:
 
 #### `affinity`
 
-An `Item` object that specifies the item to apply a bonus modifier to if used alongside this Revelation in a Warpath.
+An `Ingredient` object that specifies an item matcher to apply a bonus modifier to if used alongside this Revelation in a Warpath.
 
 #### `synergy`
 
