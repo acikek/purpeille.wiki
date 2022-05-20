@@ -43,6 +43,10 @@ A decimal representing a certain modifier for each component. For Revelations, t
 
 A boolean representing whether to ignore any slot index check against the component catalyst; i.e., this component will activate when the catalyst is placed in any slot. Useful for when you only want a few Warpaths.
 
+#### `whitelist`
+
+A list of IDs that controls which components are able to interact with this component. This is optional - if left off entirely, all components will be whitelisted. The IDs are not sanitized, so any ID can be listed, but it will only function for the opposite component type.
+
 #### Example
 
 ```json
@@ -53,7 +57,10 @@ A boolean representing whether to ignore any slot index check against the compon
     "item": "minecraft:gunpowder"
   },
   "index": 2,
-  "modifier": 1.5
+  "modifier": 1.5,
+  "whitelist": [
+    "purpeille:spirit"
+  ]
 }
 ```
 
@@ -107,7 +114,8 @@ Whether to cast the final modifier value to an integer instead of keeping it as 
   "synergy": {
     "purpeille:limitless": "opposition"
   },
-  "multiply": true
+  "multiply": false,
+  "force_int": true
 }
 ```
 
