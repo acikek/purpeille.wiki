@@ -85,6 +85,10 @@ An object of Aspect IDs to Synergy strings that controls synergy overrides betwe
 
 Whether to use the `MULTIPLY_AFTER` attribute operation for the modifier instead of `ADDITION`.
 
+#### `force_int`
+
+Whether to cast the final modifier value to an integer instead of keeping it as a decimal. Useful for attributes where decimal values don't make sense. If used on a decimal below `1.0`, no modifier will be applied (as the value will be `0`). Should only be used on modifiers with the `ADDITION` operation.
+
 #### Example
 
 ```json
